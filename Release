@@ -1,0 +1,29 @@
+Architectures: iphoneos-arm
+Codename: ios
+Components: main
+Date: Sun, 13 Dec 2026 16:43:54 +0000
+Description: iPhone4s67 repo - tweaks and apps for old iOS
+Label: iPhone4s67
+Origin: iPhone4s67
+Suite: stable
+Version: 1.0
+MD5Sum:
+ 19e873a08b6feef7798f2c6247a832e7             1286 Packages
+ dc300a9e142fd2fb7bff2317538105b7              717 Packages.bz2
+ b3b3909511de5e4147c0212d23c6152f              631 Packages.gz
+ 4576a9e6d4c7800cb24fe31052296285             1778 Release
+SHA1:
+ 3af8ee46187f933124a2f0714eed3d49d382078d             1286 Packages
+ ec9d90d1560423948b4eaf1111505dced196b029              717 Packages.bz2
+ f61cd4875b0dc103578bfcf43fb445f6a259131c              631 Packages.gz
+ 5a02fdab873d96be6d92445778e03d4891ac88b7             1778 Release
+SHA256:
+ 084f5d07f2edbb376bea0b7a92903a524fc457e72d8e59505a95ee3aeac4f517             1286 Packages
+ a2aaa87a2ee92f2fa9d8a8870465a798660b9611ed116f40293e19d13b48312c              717 Packages.bz2
+ 69f86a7ee7c604173c09a79a6ce3e6d49957e27920c0d4630440f67781190b9a              631 Packages.gz
+ 47e25c3397ebef382eca11f02c3727047201af5d16ac62f705fad482865c697a             1778 Release
+SHA512:
+ 0376b3c674fdc9dfe3cbefe2532a05bf19e5bee439cd8eb8b3a36a78b7b58c89be7fa99a4be040ffaef4dc59c0eb1be9df2e51a359ecfe1cdf59cc92a148eba6             1286 Packages
+ b0e53c08b45c92b07971d783435678b37deb0ceb3f5bf42fd44899cb380806375c1142d6f9b84ffd09fd242b48aae3c72737a7f45acbe3df1a59fa30bd8b6539              717 Packages.bz2
+ 668e19834fcabbceb3e63b71d754f1d8bb7d6b6fb8ca4fe72f06449bcb8d4481f82f818748e6913d73fd6ed48927532fcc449d3da887d6b917c4fbc9325662b6              631 Packages.gz
+ b03d2c9f84325138a61a975f183da1a3e2bdd5b1aa14ed4ff9405cc7c2afe8de8cb0f04b8fab1c09413959ab13143a70ee6a80b3544c61642c31e8ce2460d7f0             1778 Release
