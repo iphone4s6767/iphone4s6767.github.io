@@ -1,0 +1,38 @@
+Package: com.iphone4s67.gmail4s
+Version: 0.1.3
+Architecture: iphoneos-arm
+Maintainer: iphone4s67
+Installed-Size: 824
+Depends: firmware (>= 5.0)
+Filename: debs/com.iphone4s67.gmail4s_0.1.3_iphoneos-arm.deb
+Size: 480096
+MD5sum: 061215ac24f77555981e0b51ec24b733
+SHA1: 4b077d5658df4422a5e202d4cb3a80fbea6c7c1d
+SHA256: 2c712e5c3368f780ea20160d1e45d319ccbed9ceac59e47756f3d39cc5b68f9a
+Section: Productivity
+Homepage: https://iphone4s6767.github.io/
+Description: Liquid-glass Gmail client for old iOS (5 - 10)
+Author: iphone4s67
+Depiction: https://iphone4s6767.github.io/gmail4s.html
+Icon: file:///Applications/Gmail4S.app/Icon@2x.png
+Name: Gmail
+
+Package: com.iphone4s67.jana4s
+Version: 0.2.0
+Architecture: iphoneos-arm
+Maintainer: iphone4s67
+Installed-Size: 2216
+Depends: firmware (>= 6.0)
+Filename: debs/com.iphone4s67.jana4s_0.2.0_iphoneos-arm.deb
+Size: 1667706
+MD5sum: 6e070d04a441712ed9771216a6d63af1
+SHA1: 2d146e40e8e57b39bbd92e9008115a980f9a0659
+SHA256: 91b342a3e71a32ae2c0093738d8107ba7fa58844c8171db89b1810a63d1406a7
+Section: Utilities
+Homepage: https://iphone4s6767.github.io/
+Description: Unofficial parcel tracker for Jańa Post (iOS 6 - 10)
+Author: iphone4s67
+Depiction: https://iphone4s6767.github.io/jana4s.html
+Icon: file:///Applications/Jana4S.app/Icon@2x.png
+Name: Jana 4S
+
