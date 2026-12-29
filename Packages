@@ -36,21 +36,23 @@ Depiction: https://iphone4s6767.github.io/jana4s.html
 Icon: file:///Applications/Jana4S.app/Icon@2x.png
 Name: Jana 4S
 
-Package: com.vineback.tweak
-Version: 0.1.0
+Package: com.iphone4s67.vine4s
+Version: 0.2.0
 Architecture: iphoneos-arm
 Maintainer: iphone4s67
-Installed-Size: 112
+Installed-Size: 216
 Depends: mobilesubstrate, firmware (>= 6.0)
-Filename: debs/com.vineback.tweak_0.1.0_iphoneos-arm.deb
-Size: 41864
-MD5sum: 79a66de5f86ca9e63592c38dde5c1ae3
-SHA1: 75d48a4c3e4a70c71b53ffa86fee1a911f788a11
-SHA256: fe39e6a318992581db9ad3f9c7ebe247d8d9d055e028bc63a0a45dc959b264e0
+Conflicts: com.vineback.tweak
+Replaces: com.vineback.tweak
+Filename: debs/com.iphone4s67.vine4s_0.2.0_iphoneos-arm.deb
+Size: 46664
+MD5sum: 4c1e893f79e2f8e470238aeb6c3a54a8
+SHA1: 5a068a7864257ee0ce402453c76d53b37a567936
+SHA256: b6abdd8fe6bdd317c543c595f9ea78233d9920f60fdc1da1bb0e97af6caa714a
 Section: Tweaks
 Homepage: https://iphone4s6767.github.io/
-Description: TEST. Brings the original Vine 2.5.1 app back with videos from diVine (iOS 6+). Vine itself is not included.
+Description: Vine4s - the tweak that brings Vine back to life. Works on iOS 6 - iOS 10. Requires Vine 2.5.1.
 Author: iphone4s67
-Depiction: https://iphone4s6767.github.io/vineback.html
-Name: VineBack
+Depiction: https://iphone4s6767.github.io/vine4s.html
+Name: Vine4s
 
