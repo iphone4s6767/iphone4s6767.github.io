@@ -37,18 +37,18 @@ Icon: file:///Applications/Jana4S.app/Icon@2x.png
 Name: Jana 4S
 
 Package: com.iphone4s67.vine4s
-Version: 0.3.0
+Version: 0.4.0
 Architecture: iphoneos-arm
 Maintainer: iphone4s67
-Installed-Size: 216
+Installed-Size: 232
 Depends: mobilesubstrate, firmware (>= 6.0)
 Conflicts: com.vineback.tweak
 Replaces: com.vineback.tweak
-Filename: debs/com.iphone4s67.vine4s_0.3.0_iphoneos-arm.deb
-Size: 47964
-MD5sum: 07461de2111f77547e0fa487bb539156
-SHA1: e328b8bcdac9184265626119d7ceb226a643844d
-SHA256: 454463d8282ab5bde450197fbc05266d8180354a2e715d786c56d1090fd9138d
+Filename: debs/com.iphone4s67.vine4s_0.4.0_iphoneos-arm.deb
+Size: 59922
+MD5sum: 81c4a3e3fc0248baaabe632aa104d57d
+SHA1: a6a53307b9ec68d10fdd4b7f928b1b04355ad08b
+SHA256: d4d9260fa89b27742ea1d553779409e9b975aff29453af1362a3b48c1a75ce94
 Section: Tweaks
 Homepage: https://iphone4s6767.github.io/
 Description: Vine4s - the tweak that brings Vine back to life. Works on iOS 6 - iOS 10. Requires Vine 2.5.1.
