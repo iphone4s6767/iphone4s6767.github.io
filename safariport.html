@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Safari Port</title>
+<style>
+body { margin: 0; background: #efeff4; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #222; font-size: 15px; line-height: 1.45; }
+.card { background: #fff; border-radius: 10px; margin: 12px; padding: 12px 14px; }
+h2 { font-size: 17px; margin: 0 0 6px; }
+ul { padding-left: 18px; margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h2>Safari Port 0.1.0 (тестовая версия / test)</h2>
+  Современные сайты прямо в Safari на iOS 7.x и 10.x. Страницы открывает Chromium 150, интерфейс остаётся от Safari.<br>
+  Modern sites inside Safari on iOS 7.x and 10.x. Chromium 150 renders the page, Safari keeps its interface.
+</div>
+<div class="card">
+  <h2>Какой пакет ставить</h2>
+  <ul>
+    <li><b>armv7</b>: iPhone 4, 4S, 5, 5C, iPad 2, 3, 4, iPad mini 1, iPod touch 5</li>
+    <li><b>arm64</b>: iPhone 5S и новее, iPad Air, iPad mini 2 и новее, iPod touch 6</li>
+  </ul>
+  Нужно около 150 МБ на системном разделе. Если места мало, пакет не установится и напишет об этом.
+</div>
+<div class="card">
+  <h2>Важно знать</h2>
+  <ul>
+    <li>Версия ещё не проверена на телефонах. Возможны ошибки и вылеты.</li>
+    <li>Движок работает без JIT, тяжёлые сайты на старых телефонах будут медленными.</li>
+    <li>У страниц нет отдельной песочницы. Не вводите на них важные пароли и данные карт.</li>
+    <li>Частный доступ, PDF и загрузки остаются на родном движке Safari. Вход на сайты нужно выполнить заново.</li>
+    <li>На iOS 8 и 9 твик пока не включается.</li>
+    <li>Выключатель, список исключений и очистка данных: Настройки → Safari Port.</li>
+    <li>Если Safari дважды подряд закрылся сразу после запуска, в третий раз он откроется на родном движке.</li>
+  </ul>
+</div>
+<div class="card">
+  Движок: <a href="https://github.com/sqmrak/yoko">yoko 1.5.0</a>, автор sqmrak. Лицензия GPL-3.0. <a href="safariport-src.zip">Исходники твика</a>.<br>
+  Неофициальный твик, не связан с Apple и Google.
+</div>
+</body>
+</html>

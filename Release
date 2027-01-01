@@ -1,25 +1,25 @@
 Architectures: iphoneos-arm
 Codename: ios
 Components: main
-Date: Tue, 29 Dec 2026 12:35:09 +0000
+Date: Fri, 01 Jan 2027 11:17:15 +0000
 Description: iPhone4s67 repo - tweaks and apps for old iOS
 Label: iPhone4s67
 Origin: iPhone4s67
 Suite: stable
 Version: 1.0
 MD5Sum:
- 268b4d9d7655679a7958477e7d3f6d53             1992 Packages
- b30553b4d83a4543e96eb1085489f908              989 Packages.bz2
- e398d3c98846919f7062037f8b618d6a              864 Packages.gz
+ 6740b221802945fc20647d4aa43d9aeb             3740 Packages
+ 37d719b63684bc6c21b0584edd5b0e62             1496 Packages.bz2
+ db98e7e3311a2b4a4c1f67b28c3e8cc7             1296 Packages.gz
 SHA1:
- 522ab7265cd394c512969c91b616793c78163b9f             1992 Packages
- 47faa1c0448ce3c93fa391524a4da1115d16793d              989 Packages.bz2
- d37046b30885f435b21ab8d621cc305a0d253dbd              864 Packages.gz
+ c4c619f73a9f32f4b22e11f6b2f98c531d5c5f96             3740 Packages
+ 52c96d348deabd55b9ef27d5c50bbcbb939dfe5d             1496 Packages.bz2
+ 25cd01bbed8d43deceebae58b9aba8e0b99c5b87             1296 Packages.gz
 SHA256:
- 9bb0573b6119f2972a73107847a309b98c766202cc68f2d18519e90a6c46774a             1992 Packages
- 3e1711b927b2a398150a502f5741e08788d01cdcf0f29063d133daa0ec913871              989 Packages.bz2
- 472f0ced9693d8c2a2797635237e45f0124d02cac32c9c40015af5a997c7c011              864 Packages.gz
+ b62b20180a059d53d6c5e5a209d23b122f2945e9b4fac827fa12562b3639ec22             3740 Packages
+ 2fec86a4b3e1da53717f1875542e94c5dd68f9df29c2dc1977996e83d408679e             1496 Packages.bz2
+ 313a17db40b2e3f5142420ff3e15f321824c42a972f1e9dcae8a0e0c26040bb0             1296 Packages.gz
 SHA512:
- 8b4b9270c45216fd39a0b5937c6d6491baeaee79e0c45c70d1c003f0c35cb16831b94df20eabcef1066000170148fdb0252ac721b25701125d9da74eb4d66c98             1992 Packages
- 65cbc91ce7d182fc5ffc99df153505f783708276787a05f8069929c10d461693f372329629e97b1e0f06c510bb52bc666c9f515fa0778412ab1c2b5b7f025d5e              989 Packages.bz2
- 0c34310697c516002a581bad5c412d65196658e85db5a65e78056bda99474340d6a44ca6dd3e70e625c260a26f705eacc25f307fb8b04ed0dd1a820438637554              864 Packages.gz
+ 4ed42377431c4fea5632638fdcf254c8fdfafd1ab3d0abc38b167fe5a3cb2603df2c31bb1efcbbb58df794cf71066bba76d06eaddb8388b409a353a242547610             3740 Packages
+ b75c5320a2f1afb0a7869e68b03a586bb9b69b46de45172766b8634418711febf7730f49d7764bb7bda8f909f59404050855d29dd0cebe63c17b907d0b57d04f             1496 Packages.bz2
+ bde295aa71a7cd9ddc0b34763b57118c2e1f64da3f84c7c22de5160372cab641ff11338605267523ddd9cdba9fbb61b13a0633d3638921d27b7b88034a4ceeb6             1296 Packages.gz

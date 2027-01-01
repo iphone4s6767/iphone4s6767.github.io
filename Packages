@@ -56,3 +56,47 @@ Author: iphone4s67
 Depiction: https://iphone4s6767.github.io/vine4s.html
 Name: Vine4s
 
+Package: com.iphone4s67.safariport64
+Name: Safari Port (arm64)
+Version: 0.1.0
+Architecture: iphoneos-arm
+Maintainer: iphone4s67
+Author: iphone4s67
+Section: Tweaks
+Priority: optional
+Installed-Size: 155736
+Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
+Conflicts: com.iphone4s67.safariport
+Replaces: com.iphone4s67.safariport
+Homepage: https://iphone4s6767.github.io/
+Depiction: https://iphone4s6767.github.io/safariport.html
+Filename: debs/com.iphone4s67.safariport64_0.1.0_iphoneos-arm.deb
+Size: 44728434
+MD5sum: 0649451d927e68284bee387e8658259c
+SHA1: c31019fcc3d70919ff62bd4bd3784b181fba2e69
+SHA256: 6e1c59ac7cc57856d9c6f45cab2f577f04dcd09b28c4466c53ec3eabcc5b0e80
+Description: TEST: modern web in Safari on iOS 7 and iOS 10
+ Opens pages in Chromium 150 (yoko engine) inside Safari. Works on iOS 7.x and 10.x; stays off on iOS 8 and 9.
+
+Package: com.iphone4s67.safariport
+Name: Safari Port (armv7)
+Version: 0.1.0
+Architecture: iphoneos-arm
+Maintainer: iphone4s67
+Author: iphone4s67
+Section: Tweaks
+Priority: optional
+Installed-Size: 132412
+Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
+Conflicts: com.iphone4s67.safariport64
+Replaces: com.iphone4s67.safariport64
+Homepage: https://iphone4s6767.github.io/
+Depiction: https://iphone4s6767.github.io/safariport.html
+Filename: debs/com.iphone4s67.safariport_0.1.0_iphoneos-arm.deb
+Size: 50709026
+MD5sum: 30ccd27b79d5c64ac585ba16e2c54be3
+SHA1: be5b7d1c0bcfc4da101fe0c40b48376aa4dce8da
+SHA256: ee2664df3f2c70c33d9b211447c05588449426454687a442dee395fde7256dcf
+Description: TEST: modern web in Safari on iOS 7 and iOS 10
+ Opens pages in Chromium 150 (yoko engine) inside Safari. Works on iOS 7.x and 10.x; stays off on iOS 8 and 9.
+
